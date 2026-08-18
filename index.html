@@ -15,8 +15,58 @@
     <link rel="stylesheet" href="styles/output.css" />
   </head>
   <body class="font-poppins bg-base-100 text-base-content min-h-screen">
-    <!-- Main container where sections will be added step by step -->
-    <div id="app"></div>
+    <!-- Navbar / Header Section -->
+    <header class="border-b border-base-200 bg-base-100 sticky top-0 z-50">
+      <nav
+        class="container mx-auto px-4 md:px-8 py-3 flex items-center justify-between"
+      >
+        <!-- Logo & Brand Name -->
+        <a
+          href="#"
+          class="flex items-center gap-2 text-xl md:text-2xl font-bold"
+        >
+          <img
+            src="assets/images/logo.png"
+            alt="English Janala Logo"
+            class="h-8 md:h-10 w-auto"
+          />
+          <span class="font-poppins text-base-content">English</span>
+          <span class="font-hind text-primary">জানালা</span>
+        </a>
+
+        <!-- Action Buttons -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <!-- FAQ -->
+          <a
+            href="#faq"
+            class="btn btn-ghost btn-sm sm:btn-md gap-2 font-poppins text-base-content"
+          >
+            <i class="fa-regular fa-circle-question text-lg text-primary"></i>
+            <span>FAQ</span>
+          </a>
+
+          <!-- Learn -->
+          <a
+            href="#learn"
+            class="btn btn-ghost btn-sm sm:btn-md gap-2 font-poppins text-base-content"
+          >
+            <i class="fa-solid fa-book-open text-lg text-primary"></i>
+            <span>Learn</span>
+          </a>
+
+          <!-- Logout -->
+          <button
+            class="btn btn-outline btn-primary btn-sm sm:btn-md gap-2 font-poppins"
+          >
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            <span>Logout</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="app" class="container mx-auto px-4 md:px-8 py-8"></main>
 
     <!-- Modular Scripts -->
     <script src="js/api.js"></script>
