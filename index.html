@@ -66,7 +66,139 @@
     </header>
 
     <!-- Main Content Area -->
-    <main id="app" class="container mx-auto px-4 md:px-8 py-8"></main>
+    <main id="app" class="container mx-auto px-4 md:px-8 py-8">
+      <!-- Hero / Welcome Section -->
+      <section class="container mx-auto px-4 md:px-8 py-8 md:py-16">
+        <div
+          class="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12"
+        >
+          <!-- Left Column: Content & Inputs -->
+          <div class="w-full lg:w-1/2 space-y-6 text-left">
+            <!-- Main Heading -->
+            <h1
+              class="text-3xl sm:text-4xl lg:text-5xl font-bold font-poppins text-slate-900"
+            >
+              <span class="text-sky-500">English</span> is Easy!!
+            </h1>
+
+            <!-- Bengali Description Text -->
+            <p
+              class="font-hind text-gray-600 text-base sm:text-lg leading-relaxed max-w-xl"
+            >
+              আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা
+              আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে
+              যাবে অন্য একটি Level এ
+            </p>
+
+            <!-- Input Form Stack -->
+            <form
+              class="flex flex-col gap-3 max-w-xs"
+              onsubmit="event.preventDefault()"
+            >
+              <input
+                type="text"
+                id="user-name-input"
+                placeholder="Enter Your Name"
+                class="input input-bordered w-full font-poppins text-sm bg-white text-slate-800 placeholder:text-gray-400"
+              />
+              <input
+                type="password"
+                id="user-password-input"
+                placeholder="Enter Your Password"
+                class="input input-bordered w-full font-poppins text-sm bg-white text-slate-800 placeholder:text-gray-400"
+              />
+              <button
+                type="submit"
+                id="btn-get-started"
+                class="btn bg-indigo-600 hover:bg-indigo-700 text-white border-none font-poppins text-sm w-fit px-6 min-h-0 h-10 rounded-lg"
+              >
+                Get Started
+              </button>
+            </form>
+          </div>
+
+          <!-- Right Column: Hero Image -->
+          <div class="w-full lg:w-1/2 flex justify-center lg:justify-end">
+            <img
+              src="assets/images/hero-student.png"
+              alt="Student learning English"
+              class="w-full max-w-md lg:max-w-lg object-contain"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Vocabulary Lessons Section -->
+      <section id="learn" class="container mx-auto px-4 md:px-8 py-12">
+        <!-- Section Title -->
+        <h2
+          class="text-3xl md:text-4xl font-bold font-poppins text-center text-slate-900 mb-8"
+        >
+          <span class="text-sky-500">Let's</span> Learn Vocabularies
+        </h2>
+
+        <!-- Lesson Navigation Buttons -->
+        <div
+          class="flex flex-wrap items-center justify-center gap-3 md:gap-4 mb-10"
+        >
+          <button
+            class="btn btn-outline border-indigo-500 text-indigo-600 hover:bg-indigo-600 hover:border-indigo-600 hover:text-white font-poppins text-sm btn-sm md:btn-md gap-2 rounded-lg"
+          >
+            <i class="fa-solid fa-book-open"></i>
+            <span>Lesson -1</span>
+          </button>
+          <button
+            class="btn btn-outline border-indigo-500 text-indigo-600 hover:bg-indigo-600 hover:border-indigo-600 hover:text-white font-poppins text-sm btn-sm md:btn-md gap-2 rounded-lg"
+          >
+            <i class="fa-solid fa-book-open"></i>
+            <span>Lesson -2</span>
+          </button>
+          <button
+            class="btn btn-outline border-indigo-500 text-indigo-600 hover:bg-indigo-600 hover:border-indigo-600 hover:text-white font-poppins text-sm btn-sm md:btn-md gap-2 rounded-lg"
+          >
+            <i class="fa-solid fa-book-open"></i>
+            <span>Lesson -3</span>
+          </button>
+          <button
+            class="btn btn-outline border-indigo-500 text-indigo-600 hover:bg-indigo-600 hover:border-indigo-600 hover:text-white font-poppins text-sm btn-sm md:btn-md gap-2 rounded-lg"
+          >
+            <i class="fa-solid fa-book-open"></i>
+            <span>Lesson -4</span>
+          </button>
+          <button
+            class="btn btn-outline border-indigo-500 text-indigo-600 hover:bg-indigo-600 hover:border-indigo-600 hover:text-white font-poppins text-sm btn-sm md:btn-md gap-2 rounded-lg"
+          >
+            <i class="fa-solid fa-book-open"></i>
+            <span>Lesson -5</span>
+          </button>
+          <button
+            class="btn btn-outline border-indigo-500 text-indigo-600 hover:bg-indigo-600 hover:border-indigo-600 hover:text-white font-poppins text-sm btn-sm md:btn-md gap-2 rounded-lg"
+          >
+            <i class="fa-solid fa-book-open"></i>
+            <span>Lesson -6</span>
+          </button>
+          <button
+            class="btn btn-outline border-indigo-500 text-indigo-600 hover:bg-indigo-600 hover:border-indigo-600 hover:text-white font-poppins text-sm btn-sm md:btn-md gap-2 rounded-lg"
+          >
+            <i class="fa-solid fa-book-open"></i>
+            <span>Lesson -7</span>
+          </button>
+        </div>
+
+        <!-- Lesson Content / Empty State Display -->
+        <div
+          id="lesson-content-container"
+          class="bg-gray-100/70 rounded-3xl p-10 md:p-20 text-center flex flex-col items-center justify-center min-h-[220px]"
+        >
+          <p class="font-hind text-gray-400 text-sm md:text-base mb-2">
+            আপনি এখনো কোন Lesson Select করেন নি
+          </p>
+          <h3 class="font-hind text-slate-800 text-2xl md:text-3xl font-bold">
+            একটি Lesson Select করুন।
+          </h3>
+        </div>
+      </section>
+    </main>
 
     <!-- Modular Scripts -->
     <script src="js/api.js"></script>
