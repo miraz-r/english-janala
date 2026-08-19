@@ -139,56 +139,14 @@
 
         <!-- Lesson Navigation Buttons -->
         <div
+          id="lesson-buttons-container"
           class="flex flex-wrap items-center justify-center gap-3 md:gap-4 mb-10"
-        >
-          <button
-            class="btn btn-outline border-indigo-500 text-indigo-600 hover:bg-indigo-600 hover:border-indigo-600 hover:text-white font-poppins text-sm btn-sm md:btn-md gap-2 rounded-lg"
-          >
-            <i class="fa-solid fa-book-open"></i>
-            <span>Lesson -1</span>
-          </button>
-          <button
-            class="btn btn-outline border-indigo-500 text-indigo-600 hover:bg-indigo-600 hover:border-indigo-600 hover:text-white font-poppins text-sm btn-sm md:btn-md gap-2 rounded-lg"
-          >
-            <i class="fa-solid fa-book-open"></i>
-            <span>Lesson -2</span>
-          </button>
-          <button
-            class="btn btn-outline border-indigo-500 text-indigo-600 hover:bg-indigo-600 hover:border-indigo-600 hover:text-white font-poppins text-sm btn-sm md:btn-md gap-2 rounded-lg"
-          >
-            <i class="fa-solid fa-book-open"></i>
-            <span>Lesson -3</span>
-          </button>
-          <button
-            class="btn btn-outline border-indigo-500 text-indigo-600 hover:bg-indigo-600 hover:border-indigo-600 hover:text-white font-poppins text-sm btn-sm md:btn-md gap-2 rounded-lg"
-          >
-            <i class="fa-solid fa-book-open"></i>
-            <span>Lesson -4</span>
-          </button>
-          <button
-            class="btn btn-outline border-indigo-500 text-indigo-600 hover:bg-indigo-600 hover:border-indigo-600 hover:text-white font-poppins text-sm btn-sm md:btn-md gap-2 rounded-lg"
-          >
-            <i class="fa-solid fa-book-open"></i>
-            <span>Lesson -5</span>
-          </button>
-          <button
-            class="btn btn-outline border-indigo-500 text-indigo-600 hover:bg-indigo-600 hover:border-indigo-600 hover:text-white font-poppins text-sm btn-sm md:btn-md gap-2 rounded-lg"
-          >
-            <i class="fa-solid fa-book-open"></i>
-            <span>Lesson -6</span>
-          </button>
-          <button
-            class="btn btn-outline border-indigo-500 text-indigo-600 hover:bg-indigo-600 hover:border-indigo-600 hover:text-white font-poppins text-sm btn-sm md:btn-md gap-2 rounded-lg"
-          >
-            <i class="fa-solid fa-book-open"></i>
-            <span>Lesson -7</span>
-          </button>
-        </div>
+        ></div>
 
         <!-- Lesson Content / Empty State Display -->
         <div
           id="lesson-content-container"
-          class="bg-gray-100/70 rounded-3xl p-10 md:p-20 text-center flex flex-col items-center justify-center min-h-[220px]"
+          class="bg-gray-100/70 rounded-3xl p-10 md:p-20 text-center flex flex-col items-center justify-center min-h-55"
         >
           <p class="font-hind text-gray-400 text-sm md:text-base mb-2">
             আপনি এখনো কোন Lesson Select করেন নি
@@ -314,6 +272,42 @@
           </details>
         </div>
       </section>
+
+      <!-- Word Details Modal -->
+      <dialog id="word_modal" class="modal modal-bottom sm:modal-middle">
+        <div class="modal-box bg-white">
+          <h3
+            id="modal-word-title"
+            class="font-bold text-2xl text-slate-900 font-poppins"
+          ></h3>
+          <p
+            id="modal-word-meaning"
+            class="py-2 text-slate-600 font-hind text-lg"
+          ></p>
+          <div class="space-y-3 mt-2 font-poppins text-sm text-slate-600">
+            <p>
+              <strong>Pronunciation:</strong> /<span
+                id="modal-word-pronunciation"
+                class="text-indigo-600 font-semibold"
+              ></span
+              >/
+            </p>
+            <p>
+              <strong>When to Use:</strong>
+              <span id="modal-word-example" class="text-slate-700"></span>
+            </p>
+          </div>
+          <div class="modal-action">
+            <form method="dialog">
+              <button
+                class="btn bg-indigo-600 hover:bg-indigo-700 text-white border-none btn-sm"
+              >
+                Close
+              </button>
+            </form>
+          </div>
+        </div>
+      </dialog>
     </main>
 
     <!-- Footer Section -->
@@ -328,7 +322,7 @@
             class="flex items-center gap-2 text-2xl font-bold font-poppins text-slate-900"
           >
             <!-- 4-Square Sky Blue Icon -->
-            <span class="inline-grid grid-cols-2 gap-[2px] w-5 h-5 my-auto">
+            <span class="inline-grid grid-cols-2 gap-0.5 w-5 h-5 my-auto">
               <span class="bg-sky-400 rounded-[1px]"></span>
               <span class="bg-sky-400 rounded-[1px]"></span>
               <span class="bg-sky-400 rounded-[1px]"></span>
